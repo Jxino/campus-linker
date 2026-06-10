@@ -1,27 +1,38 @@
-﻿# Campus Linker
+﻿# Sentinel AI
 
-Spring Boot 기반 교내 팀 프로젝트 매칭 및 일정 관리 플랫폼
+Sentinel AI analyzes streaming network telemetry and prioritizes suspicious behavior with an explainable anomaly-detection pipeline.
 
-## Tech Stack
+> Portfolio concept project focused on practical AI and cybersecurity workflows.
 
-spring-boot, java, jpa, mysql, redis, websocket
+## Core Features
 
-## Main Features
+- Streaming packet and flow feature ingestion
+- Behavior-based anomaly scoring
+- Analyst dashboard with explainable alerts
+- Incident evidence export and audit trail
 
-- Team matching by interest and role
-- Schedule coordination with milestone tracking
-- Realtime project notification API
+## Technology
 
-## API Preview
+`python` | `pytorch` | `kafka` | `fastapi` | `docker` | `postgresql`
 
-`http
-GET /api/campus-linker
-`
+## Architecture
 
-## Run
+1. Kafka receives normalized network events.
+1. FastAPI exposes alert and investigation APIs.
+1. PyTorch inference workers calculate anomaly scores.
+1. PostgreSQL stores incidents, evidence, and analyst decisions.
 
-`ash
-./gradlew bootRun
-`
+## Security Principles
 
-This repository is a portfolio dummy project prepared for a Spring Boot MVC portfolio assignment.
+- Signed service-to-service requests
+- Role-based analyst permissions
+- Immutable incident audit records
+- Secrets supplied only through environment variables
+
+## Project Status
+
+This repository contains a portfolio-ready system design and metadata set. The scope is intentionally limited to a demonstrable concept rather than a production deployment.
+
+## License
+
+MIT License

@@ -1,0 +1,22 @@
+﻿{
+    "slug":  "sentinel-ai",
+    "title":  "Sentinel AI",
+    "description":  "실시간 네트워크 트래픽에서 침입 징후를 탐지하는 AI 기반 보안 모니터링 플랫폼",
+    "category":  "AI Security",
+    "technologies":  [
+                         "python",
+                         "pytorch",
+                         "kafka",
+                         "fastapi",
+                         "docker",
+                         "postgresql"
+                     ],
+    "features":  [
+                     "Streaming packet and flow feature ingestion",
+                     "Behavior-based anomaly scoring",
+                     "Analyst dashboard with explainable alerts",
+                     "Incident evidence export and audit trail"
+                 ],
+    "repository":  "https://github.com/Jxino/sentinel-ai",
+    "portfolioVisible":  true
+}
